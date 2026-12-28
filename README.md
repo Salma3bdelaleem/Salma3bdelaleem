@@ -4,7 +4,7 @@
 <a href="https://salma3bdelaleem.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" alt="See my portfolio" height="44"></picture></a>
 <a href="https://www.linkedin.com/in/salma3bdelaleem"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" alt="LinkedIn" height="44"></picture></a>
 <a href="mailto:Salma3bdelaleem2003@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><img src="assets/button-email-light.svg" alt="Email" height="44"></picture></a>
-<a href="https://drive.google.com/file/d/1EZLndx3yM9a16yZNX2iYx4Gg_5dtIAAP/view?usp=sharing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-cv-dark.svg"><img src="assets/button-cv-light.svg" alt="CV" height="44"></picture></a>
+<a href="https://drive.google.com/file/d/14_z5RD-rz50uk_6QPtxfP7Jn-UMfilQb/view?usp=sharing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-cv-dark.svg"><img src="assets/button-cv-light.svg" alt="CV" height="44"></picture></a>
 </p>
 
 ## About me
